@@ -1,0 +1,15 @@
+# Local config / scratch
+.claude/
+.DS_Store
+Thumbs.db
+
+# Node / build artifacts
+node_modules/
+*.log
+.netlify/
+
+# OS / editor
+.vscode/
+.idea/
+*.swp
+*~

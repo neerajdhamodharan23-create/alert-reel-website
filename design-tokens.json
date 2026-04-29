@@ -1,0 +1,225 @@
+{
+  "$schema": "https://schemas.tokens.studio/latest/tokens-schema.json",
+  "_metadata": {
+    "name": "Alert Reel Manufacturing",
+    "version": "1.0.0",
+    "description": "Design tokens for Alert Reel Manufacturing website. Compatible with Tokens Studio for Figma plugin (formerly Figma Tokens). Import via plugin > Settings > Load from JSON.",
+    "fontStack": {
+      "display": "Outfit (Google Fonts)",
+      "body": "Manrope (Google Fonts)"
+    }
+  },
+  "global": {
+    "color": {
+      "frame": {
+        "value": "#1c3661",
+        "type": "color",
+        "description": "Primary navy — header bg, footer, brands block"
+      },
+      "frame-deep": {
+        "value": "#0f2347",
+        "type": "color",
+        "description": "Deeper navy — util bar, footer base"
+      },
+      "frame-soft": {
+        "value": "#2a467a",
+        "type": "color",
+        "description": "Lighter navy — interactive states"
+      },
+      "panel": {
+        "value": "#ffffff",
+        "type": "color",
+        "description": "Panel background — main canvas"
+      },
+      "panel-tint": {
+        "value": "#f5f7fb",
+        "type": "color",
+        "description": "Tinted off-white — spotlight callout bg"
+      },
+      "soft": {
+        "value": "#eef2f6",
+        "type": "color",
+        "description": "Subtle gray — product image placeholders"
+      },
+      "ink": {
+        "value": "#0f1922",
+        "type": "color",
+        "description": "Primary text — off-black, never #000"
+      },
+      "ink-2": {
+        "value": "#2c3a44",
+        "type": "color",
+        "description": "Secondary text"
+      },
+      "ink-mute": {
+        "value": "#5f6b75",
+        "type": "color",
+        "description": "Muted text — labels, captions, body on white"
+      },
+      "ink-light": {
+        "value": "#8a96a3",
+        "type": "color",
+        "description": "Light text — placeholders"
+      },
+      "rule": {
+        "value": "#dde4e9",
+        "type": "color",
+        "description": "Borders, dividers"
+      },
+      "rule-soft": {
+        "value": "#ecf0f2",
+        "type": "color",
+        "description": "Subtle inner dividers"
+      },
+      "accent": {
+        "value": "#f5b134",
+        "type": "color",
+        "description": "Brand amber — CTAs, primary accent"
+      },
+      "accent-deep": {
+        "value": "#d99317",
+        "type": "color",
+        "description": "Amber hover state"
+      },
+      "accent-soft": {
+        "value": "#fdebcc",
+        "type": "color",
+        "description": "Soft amber — chips, hover bgs"
+      },
+      "cyan": {
+        "value": "#4ec3e8",
+        "type": "color",
+        "description": "Brand cyan — secondary accent (sparingly)"
+      },
+      "cyan-deep": {
+        "value": "#2ea4cd",
+        "type": "color",
+        "description": "Cyan hover state"
+      },
+      "stock-ok": {
+        "value": "#4a8b6b",
+        "type": "color",
+        "description": "In-stock indicator"
+      }
+    },
+
+    "fontFamily": {
+      "display": {
+        "value": "Outfit",
+        "type": "fontFamilies",
+        "description": "Headlines, section titles, product names, stat numbers"
+      },
+      "body": {
+        "value": "Manrope",
+        "type": "fontFamilies",
+        "description": "Paragraphs, UI, buttons, nav, captions"
+      }
+    },
+
+    "fontWeight": {
+      "regular": { "value": "400", "type": "fontWeights" },
+      "medium": { "value": "500", "type": "fontWeights" },
+      "semibold": { "value": "600", "type": "fontWeights" },
+      "bold": { "value": "700", "type": "fontWeights" },
+      "extrabold": { "value": "800", "type": "fontWeights" }
+    },
+
+    "fontSize": {
+      "xs": { "value": "11px", "type": "fontSizes", "description": "Eyebrows, micro-labels" },
+      "sm": { "value": "12px", "type": "fontSizes", "description": "Util bar, badges" },
+      "base": { "value": "14px", "type": "fontSizes", "description": "Body, nav, buttons" },
+      "md": { "value": "15px", "type": "fontSizes", "description": "Body emphasis, hero sub" },
+      "lg": { "value": "16.5px", "type": "fontSizes", "description": "Hero subhead" },
+      "xl": { "value": "22px", "type": "fontSizes", "description": "Quick-cat description, brand title" },
+      "2xl": { "value": "28px", "type": "fontSizes", "description": "Section titles" },
+      "3xl": { "value": "32px", "type": "fontSizes", "description": "CTA strip title" },
+      "4xl": { "value": "44px", "type": "fontSizes", "description": "Spotlight title" },
+      "stat-num": { "value": "56px", "type": "fontSizes", "description": "Stats numbers (clamp 40-56)" },
+      "hero": { "value": "60px", "type": "fontSizes", "description": "Hero headline (clamp 34-60)" }
+    },
+
+    "letterSpacing": {
+      "tight": { "value": "-0.022em", "type": "letterSpacing", "description": "Display headlines" },
+      "snug": { "value": "-0.02em", "type": "letterSpacing", "description": "Section titles" },
+      "normal": { "value": "0", "type": "letterSpacing" },
+      "wide": { "value": "0.06em", "type": "letterSpacing" },
+      "wider": { "value": "0.14em", "type": "letterSpacing", "description": "Eyebrows, micro-uppercase" },
+      "widest": { "value": "0.22em", "type": "letterSpacing", "description": "Footer headers" }
+    },
+
+    "lineHeight": {
+      "none": { "value": "1", "type": "lineHeights" },
+      "tight": { "value": "1.1", "type": "lineHeights" },
+      "snug": { "value": "1.3", "type": "lineHeights" },
+      "normal": { "value": "1.45", "type": "lineHeights" },
+      "relaxed": { "value": "1.55", "type": "lineHeights" },
+      "loose": { "value": "1.65", "type": "lineHeights" }
+    },
+
+    "spacing": {
+      "0": { "value": "0", "type": "spacing" },
+      "1": { "value": "4px", "type": "spacing" },
+      "2": { "value": "8px", "type": "spacing" },
+      "3": { "value": "12px", "type": "spacing" },
+      "4": { "value": "16px", "type": "spacing" },
+      "5": { "value": "20px", "type": "spacing" },
+      "6": { "value": "24px", "type": "spacing" },
+      "8": { "value": "32px", "type": "spacing" },
+      "10": { "value": "40px", "type": "spacing" },
+      "12": { "value": "48px", "type": "spacing" },
+      "14": { "value": "56px", "type": "spacing", "description": "Section horizontal padding" },
+      "16": { "value": "64px", "type": "spacing" },
+      "20": { "value": "80px", "type": "spacing", "description": "Hero vertical padding" }
+    },
+
+    "borderRadius": {
+      "sm": { "value": "10px", "type": "borderRadius" },
+      "md": { "value": "16px", "type": "borderRadius", "description": "Cards, banners" },
+      "lg": { "value": "28px", "type": "borderRadius" },
+      "pill": { "value": "999px", "type": "borderRadius", "description": "Buttons, search, badges" }
+    },
+
+    "shadow": {
+      "card": {
+        "value": "0 10px 30px -18px rgba(8, 30, 40, 0.35)",
+        "type": "boxShadow"
+      },
+      "soft": {
+        "value": "0 6px 18px -10px rgba(8, 30, 40, 0.18)",
+        "type": "boxShadow"
+      },
+      "brand-card": {
+        "value": "0 10px 30px -18px rgba(0, 0, 0, 0.4)",
+        "type": "boxShadow",
+        "description": "White brand card on navy bg"
+      },
+      "brand-card-hover": {
+        "value": "0 22px 44px -20px rgba(0, 0, 0, 0.55)",
+        "type": "boxShadow"
+      },
+      "search-focus": {
+        "value": "0 0 0 3px rgba(245, 177, 52, 0.35)",
+        "type": "boxShadow",
+        "description": "Amber focus ring"
+      }
+    },
+
+    "size": {
+      "container-max": { "value": "1400px", "type": "sizing", "description": "Max content width" },
+      "header-h": { "value": "88px", "type": "sizing", "description": "Header height (incl. padding)" },
+      "icon-btn": { "value": "40px", "type": "sizing" },
+      "logo-h": { "value": "44px", "type": "sizing", "description": "Header logo image height" },
+      "brand-logo-h": { "value": "140px", "type": "sizing", "description": "Brand portfolio logo height" }
+    },
+
+    "easing": {
+      "default": { "value": "cubic-bezier(0.16, 1, 0.3, 1)", "type": "other" }
+    },
+
+    "duration": {
+      "fast": { "value": "180ms", "type": "other" },
+      "mid": { "value": "280ms", "type": "other" },
+      "slow": { "value": "600ms", "type": "other" }
+    }
+  }
+}
